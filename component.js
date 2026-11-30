@@ -1,20 +1,44 @@
-// Single source of truth for the shared sidebar and topbar.
- // Run this website through a local/server HTTP URL (not file://).
-(async function () {
-  async function insert(id, url) {
-    const target = document.getElementById(id);
-    if (!target) return;
+
+document.addEventListener("DOMContentLoaded", async () => {
+
+    const components = [
+        {
+            id: "site-sidebar",
+            url: "./Component/sidebar.html"
+        },
+        {
+            id: "site-topbar",
+            url: "./Component/topbar.html"
+        }
+    ];
+
     try {
-      const response = await fetch(url);
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      target.innerHTML = await response.text();
+        await Promise.all(
+            components.map(async ({ id, url }) => {
+                const element = document.getElementById(id);
+
+                if (!element) {
+                    throw new Error(`Container #${id} not found`);
+                }
+
+                const response = await fetch(url);
+
+                if (!response.ok) {
+                    throw new Error(`${url}: HTTP ${response.status}`);
+                }
+
+                element.innerHTML = await response.text();
+            })
+        );
+
+        console.log("Sidebar and Topbar loaded!");
+
+        document.dispatchEvent(
+            new CustomEvent("site-components-ready")
+        );
+
     } catch (error) {
-      console.error(`Unable to load ${url}:`, error);
+        console.error("Component loading failed:", error);
     }
-  }
-  await Promise.all([
-    insert('site-sidebar', 'Component/sidebar.html'),
-    insert('site-topbar', 'Component/topbar.html')
-  ]);
-  document.dispatchEvent(new CustomEvent('site-components-ready'));
-})();
+
+});
