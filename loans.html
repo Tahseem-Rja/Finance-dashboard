@@ -3,13 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Loans dashboard and lending portfolio">
     <title>Loans Dashboard</title>
+    <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -52,254 +51,346 @@
         </div>
     </aside>
     <main class="ln-page">
+        <header class="topbar">
+            <div class="breadcrumb-text">
+                Workspace <i class="bi bi-chevron-right"></i> <strong>Dashboard</strong>
+            </div>
 
-        <!-- Page heading -->
+            <div class="search-box">
+                <i class="bi bi-search"></i>
+                <input type="text" placeholder="Search transactions, people, or anything...">
+                <span>⌘ K</span>
+            </div>
+
+            <div class="top-actions">
+                <i class="bi bi-bell notification"></i>
+                <div class="profile">
+                    <div class="profile-avatar">AC</div>
+                    <div>
+                        <h6>User</h6>
+                        <small>Administrator</small>
+                    </div>
+                    <i class="bi bi-chevron-down"></i>
+                </div>
+            </div>
+        </header>
+        <!-- PAGE HEADER -->
         <section class="ln-header">
-            <div class="ln-header-copy">
-                <h1>Loans</h1>
-                <p>A clear view of your lending portfolio, from application to repayment.</p>
+            <div>
+                <h1 class="ln-heading">Loans</h1>
+                <p class="ln-subheading">A clear view of your lending portfolio, from application to repayment.</p>
             </div>
-
             <div class="ln-header-actions">
-                <button class="ln-date-btn" type="button">
-                    <i class="bi bi-calendar3"></i>
-                    <span>Oct 1 – 31, 2026</span>
-                </button>
-                <button class="ln-primary-btn" type="button">
-                    <i class="bi bi-plus-lg"></i>
-                    <span>New application</span>
-                </button>
+                <button class="ln-date-btn" type="button"><i class="bi bi-calendar3"></i> Oct 1 – 31, 2026</button>
+                <button class="ln-new-btn" type="button" data-bs-toggle="modal" data-bs-target="#lnNewApplication"><i
+                        class="bi bi-plus-lg"></i> New application</button>
             </div>
         </section>
 
-        <!-- KPI cards -->
-        <section class="ln-stats-grid">
-            <article class="ln-stat-card">
-                <div class="ln-stat-top">
-                    <span>Outstanding portfolio</span>
-                    <span class="ln-stat-icon ln-icon-purple"><i class="bi bi-bank"></i></span>
-                </div>
-                <div class="ln-stat-value-row">
-                    <h2>$18,600,000</h2>
-                    <span class="ln-trend ln-trend-up"><i class="bi bi-arrow-up-right"></i> 9.4%</span>
-                </div>
-                <p>186 active loans · October close</p>
-            </article>
-
-            <article class="ln-stat-card">
-                <div class="ln-stat-top">
-                    <span>Applications this month</span>
-                    <span class="ln-stat-icon ln-icon-blue"><i class="bi bi-files"></i></span>
-                </div>
-                <div class="ln-stat-value-row">
-                    <h2>32</h2>
-                    <span class="ln-trend ln-trend-up"><i class="bi bi-arrow-up-right"></i> 6 vs. Sep</span>
-                </div>
-                <p>20 pending documentation or review</p>
-            </article>
-
-            <article class="ln-stat-card">
-                <div class="ln-stat-top">
-                    <span>Collection rate</span>
-                    <span class="ln-stat-icon ln-icon-green"><i class="bi bi-check-circle"></i></span>
-                </div>
-                <div class="ln-stat-value-row">
-                    <h2>97.8%</h2>
-                    <span class="ln-trend ln-trend-up"><i class="bi bi-arrow-up-right"></i> 1.1 pts</span>
-                </div>
-                <p>$1.174M collected / $1.20M due</p>
-            </article>
-
-            <article class="ln-stat-card">
-                <div class="ln-stat-top">
-                    <span>Non-performing loans</span>
-                    <span class="ln-stat-icon ln-icon-orange"><i class="bi bi-shield-check"></i></span>
-                </div>
-                <div class="ln-stat-value-row">
-                    <h2>1.8%</h2>
-                    <span class="ln-trend ln-trend-down"><i class="bi bi-arrow-down-right"></i> 0.4 pts</span>
-                </div>
-                <p>$334,800 · Below 2.5% threshold</p>
-            </article>
-        </section>
-
-        <!-- Application journey and watchlist -->
-        <section class="ln-overview-grid">
-            <article class="ln-journey-card">
-                <div class="ln-card-heading">
-                    <div>
-                        <h2>Application journey</h2>
-                        <p>October intake · 32 applications</p>
+        <!-- KPI CARDS -->
+        <section class="row g-3 ln-stats-row">
+            <div class="col-12 col-sm-6 col-xl-3">
+                <div class="ln-card ln-stat-card">
+                    <div class="ln-stat-top"><span class="ln-stat-label">Outstanding portfolio</span><span
+                            class="ln-stat-icon ln-icon-purple"><i class="bi bi-bank"></i></span></div>
+                    <div class="ln-stat-middle">
+                        <div class="ln-stat-value">$18,600,000</div><span class="ln-stat-change">↗ 9.4%</span>
                     </div>
-                    <a href="#" class="ln-view-link">View funnel <i class="bi bi-arrow-right"></i></a>
+                    <div class="ln-stat-description">186 active loans · October close</div>
                 </div>
-
-                <div class="ln-journey-stages">
-                    <div class="ln-journey-stage">
-                        <strong>12</strong>
-                        <span class="ln-status ln-status-pending">Pending docs</span>
-                    </div>
-                    <div class="ln-journey-stage">
-                        <strong>08</strong>
-                        <span class="ln-status ln-status-review">Under review</span>
-                    </div>
-                    <div class="ln-journey-stage">
-                        <strong>06</strong>
-                        <span class="ln-status ln-status-approved">Approved</span>
-                    </div>
-                    <div class="ln-journey-stage">
-                        <strong>04</strong>
-                        <span class="ln-status ln-status-disbursed">Disbursed</span>
-                    </div>
-                    <div class="ln-journey-stage">
-                        <strong>02</strong>
-                        <span class="ln-status ln-status-declined">Declined</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="ln-watchlist-card">
-                <div class="ln-card-heading">
-                    <h2>Portfolio watchlist</h2>
-                    <a href="#" class="ln-view-link">Review <i class="bi bi-arrow-right"></i></a>
-                </div>
-
-                <div class="ln-watchlist-alert">
-                    <span class="ln-alert-icon"><i class="bi bi-exclamation-triangle"></i></span>
-                    <div>
-                        <h3>5 loans need attention</h3>
-                        <p>3 overdue · 2 elevated risk</p>
-                    </div>
-                </div>
-
-                <p class="ln-watchlist-note">
-                    $26,400 in overdue repayments. Contact borrowers before the next collection cycle.
-                </p>
-            </article>
-        </section>
-
-        <!-- Loan applications table -->
-        <section class="ln-applications-card">
-            <div class="ln-applications-heading">
-                <div class="ln-applications-title">
-                    <h2>Loan applications</h2>
-                    <span>32</span>
-                </div>
-                <a href="#" class="ln-view-link">Export applications <i class="bi bi-arrow-down"></i></a>
             </div>
+            <div class="col-12 col-sm-6 col-xl-3">
+                <div class="ln-card ln-stat-card">
+                    <div class="ln-stat-top"><span class="ln-stat-label">Applications this month</span><span
+                            class="ln-stat-icon ln-icon-blue"><i class="bi bi-files"></i></span></div>
+                    <div class="ln-stat-middle">
+                        <div class="ln-stat-value">32</div><span class="ln-stat-change">↗ 6 vs. Sep</span>
+                    </div>
+                    <div class="ln-stat-description">20 pending documentation or review</div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-xl-3">
+                <div class="ln-card ln-stat-card">
+                    <div class="ln-stat-top"><span class="ln-stat-label">Collection rate</span><span
+                            class="ln-stat-icon ln-icon-green"><i class="bi bi-check-circle"></i></span></div>
+                    <div class="ln-stat-middle">
+                        <div class="ln-stat-value">97.8%</div><span class="ln-stat-change">↗ 1.1 pts</span>
+                    </div>
+                    <div class="ln-stat-description">$1.174M collected / $1.20M due</div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-xl-3">
+                <div class="ln-card ln-stat-card">
+                    <div class="ln-stat-top"><span class="ln-stat-label">Non-performing loans</span><span
+                            class="ln-stat-icon ln-icon-orange"><i class="bi bi-shield-check"></i></span></div>
+                    <div class="ln-stat-middle">
+                        <div class="ln-stat-value">1.8%</div><span class="ln-stat-change">↘ 0.4 pts</span>
+                    </div>
+                    <div class="ln-stat-description">$334,800 · Below 2.5% threshold</div>
+                </div>
+            </div>
+        </section>
 
+        <!-- APPLICATION JOURNEY + WATCHLIST -->
+        <section class="row g-3 ln-middle-row">
+            <div class="col-12 col-lg-8">
+                <div class="ln-card ln-journey-card h-100">
+                    <div class="d-flex justify-content-between align-items-start gap-2">
+                        <div>
+                            <h2 class="ln-section-heading">Application journey</h2>
+                            <p class="ln-section-description">October intake · 32 applications</p>
+                        </div>
+                        <a href="#" class="ln-view-link">View funnel <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                    <div class="ln-journey-stages">
+                        <div class="ln-stage">
+                            <div class="ln-stage-number">12</div><span class="ln-status ln-status-pending">Pending
+                                docs</span>
+                        </div>
+                        <div class="ln-stage">
+                            <div class="ln-stage-number">08</div><span class="ln-status ln-status-review">Under
+                                review</span>
+                        </div>
+                        <div class="ln-stage">
+                            <div class="ln-stage-number">06</div><span
+                                class="ln-status ln-status-approved">Approved</span>
+                        </div>
+                        <div class="ln-stage">
+                            <div class="ln-stage-number">04</div><span
+                                class="ln-status ln-status-disbursed">Disbursed</span>
+                        </div>
+                        <div class="ln-stage">
+                            <div class="ln-stage-number">02</div><span
+                                class="ln-status ln-status-declined">Declined</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-4">
+                <div class="ln-card ln-watchlist-card h-100">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h2 class="ln-section-heading mb-0">Portfolio watchlist</h2><a href="#"
+                            class="ln-view-link">Review <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                    <div class="ln-watch-alert">
+                        <div class="ln-alert-icon"><i class="bi bi-exclamation-triangle"></i></div>
+                        <div>
+                            <div class="ln-alert-title">5 loans need attention</div>
+                            <div class="ln-alert-subtitle">3 overdue · 2 elevated risk</div>
+                        </div>
+                    </div>
+                    <p class="ln-watch-description">$26,400 in overdue repayments. Contact borrowers before the next
+                        collection
+                        cycle.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOAN APPLICATIONS TABLE -->
+        <section class="ln-card ln-table-card">
+            <div class="ln-table-header d-flex justify-content-between align-items-center gap-3">
+                <h2 class="ln-table-title">Loan applications <span class="ln-count-badge" id="lnTotalBadge">32</span>
+                </h2>
+                <button class="ln-export" id="lnExportBtn" type="button">Export applications <i
+                        class="bi bi-download"></i></button>
+            </div>
             <div class="ln-toolbar">
-                <label class="ln-search">
-                    <i class="bi bi-search"></i>
-                    <input type="search" placeholder="Search loan applications..." aria-label="Search loan applications">
-                </label>
-
-                <div class="ln-filter-buttons">
-                    <button class="ln-filter-active" type="button">All applications</button>
-                    <button type="button">Status: All <i class="bi bi-chevron-down"></i></button>
-                    <button type="button">Risk: All <i class="bi bi-chevron-down"></i></button>
-                    <button type="button">More filters <i class="bi bi-chevron-down"></i></button>
+                <div class="ln-toolbar-left">
+                    <div class="ln-search"><i class="bi bi-search"></i><input type="search" id="lnSearch"
+                            placeholder="Search loan applications..." aria-label="Search loan applications"></div>
+                    <button class="ln-filter-btn active" type="button" data-status="All">All applications</button>
+                    <select class="ln-filter-btn" id="lnStatusFilter" aria-label="Filter by status">
+                        <option value="All">Status: All</option>
+                        <option>Pending docs</option>
+                        <option>Under review</option>
+                        <option>Approved</option>
+                        <option>Disbursed</option>
+                        <option>Declined</option>
+                    </select>
+                    <select class="ln-filter-btn" id="lnRiskFilter" aria-label="Filter by risk">
+                        <option value="All">Risk: All</option>
+                        <option>Low</option>
+                        <option>Medium</option>
+                        <option>High</option>
+                    </select>
+                    <button class="ln-filter-btn" type="button" id="lnMoreFilters">More filters <i
+                            class="bi bi-chevron-down"></i></button>
                 </div>
-
-                <button class="ln-settings-btn" type="button" aria-label="Table settings">
-                    <i class="bi bi-sliders"></i>
-                </button>
+                <button class="ln-tune" type="button" aria-label="Table settings"><i class="bi bi-sliders"></i></button>
             </div>
-
             <div class="ln-table-wrap">
                 <table class="ln-table">
                     <thead>
                         <tr>
-                            <th>APPLICATION</th>
-                            <th>APPLICANT / PRODUCT</th>
-                            <th>AMOUNT</th>
-                            <th>STATUS</th>
-                            <th>RISK / SCORE</th>
-                            <th>LOAN OFFICER</th>
-                            <th>SUBMITTED</th>
-                            <th>ACTION</th>
+                            <th>Application</th>
+                            <th>Applicant / Product</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Risk / Score</th>
+                            <th>Loan officer</th>
+                            <th>Submitted</th>
+                            <th>Action</th>
                         </tr>
                     </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>LN-2032</strong></td>
+                    <tbody id="lnTableBody">
+                        <tr data-status="Under review" data-risk="Low">
+                            <td><span class="ln-app-id">LN-2032</span></td>
                             <td>
-                                <div class="ln-applicant-name">Atlas Ventures</div>
-                                <small>Working capital · 24 months</small>
+                                <div class="ln-applicant">Atlas Ventures</div>
+                                <div class="ln-product">Working capital · 24 months</div>
                             </td>
-                            <td><strong>$250,000</strong></td>
+                            <td class="ln-amount">$250,000</td>
                             <td><span class="ln-status ln-status-review">Under review</span></td>
                             <td><span class="ln-risk ln-risk-low">Low · 742</span></td>
                             <td>Maya Robinson</td>
                             <td>Oct 31, 2026</td>
-                            <td><a href="#">Review <i class="bi bi-arrow-right"></i></a></td>
+                            <td><a href="#" class="ln-action">Review <i class="bi bi-arrow-right"></i></a></td>
                         </tr>
-                        <tr>
-                            <td><strong>LN-2031</strong></td>
+                        <tr data-status="Approved" data-risk="Low">
+                            <td><span class="ln-app-id">LN-2031</span></td>
                             <td>
-                                <div class="ln-applicant-name">Evergreen Partners</div>
-                                <small>Equipment finance · 36 months</small>
+                                <div class="ln-applicant">Evergreen Partners</div>
+                                <div class="ln-product">Equipment finance · 36 months</div>
                             </td>
-                            <td><strong>$180,000</strong></td>
+                            <td class="ln-amount">$180,000</td>
                             <td><span class="ln-status ln-status-approved">Approved</span></td>
                             <td><span class="ln-risk ln-risk-low">Low · 718</span></td>
                             <td>Ethan Clark</td>
                             <td>Oct 30, 2026</td>
-                            <td><a href="#">Disburse <i class="bi bi-arrow-right"></i></a></td>
+                            <td><a href="#" class="ln-action">Disburse <i class="bi bi-arrow-right"></i></a></td>
                         </tr>
-                        <tr>
-                            <td><strong>LN-2030</strong></td>
+                        <tr data-status="Pending docs" data-risk="Medium">
+                            <td><span class="ln-app-id">LN-2030</span></td>
                             <td>
-                                <div class="ln-applicant-name">Beacon Logistics</div>
-                                <small>Business expansion · 48 months</small>
+                                <div class="ln-applicant">Beacon Logistics</div>
+                                <div class="ln-product">Business expansion · 48 months</div>
                             </td>
-                            <td><strong>$420,000</strong></td>
+                            <td class="ln-amount">$420,000</td>
                             <td><span class="ln-status ln-status-pending">Pending docs</span></td>
                             <td><span class="ln-risk ln-risk-medium">Medium · 664</span></td>
                             <td>Maya Robinson</td>
                             <td>Oct 30, 2026</td>
-                            <td><a href="#">Request docs</a></td>
+                            <td><a href="#" class="ln-action">Request docs</a></td>
                         </tr>
-                        <tr>
-                            <td><strong>LN-2029</strong></td>
+                        <tr data-status="Disbursed" data-risk="Low">
+                            <td><span class="ln-app-id">LN-2029</span></td>
                             <td>
-                                <div class="ln-applicant-name">Summit Holdings</div>
-                                <small>Working capital · 12 months</small>
+                                <div class="ln-applicant">Summit Holdings</div>
+                                <div class="ln-product">Working capital · 12 months</div>
                             </td>
-                            <td><strong>$150,000</strong></td>
+                            <td class="ln-amount">$150,000</td>
                             <td><span class="ln-status ln-status-disbursed">Disbursed</span></td>
                             <td><span class="ln-risk ln-risk-low">Low · 736</span></td>
                             <td>Liam Foster</td>
                             <td>Oct 29, 2026</td>
-                            <td><a href="#">View loan</a></td>
+                            <td><a href="#" class="ln-action">View loan</a></td>
                         </tr>
-                        <tr>
-                            <td><strong>LN-2028</strong></td>
+                        <tr data-status="Under review" data-risk="High">
+                            <td><span class="ln-app-id">LN-2028</span></td>
                             <td>
-                                <div class="ln-applicant-name">Crestview Retail</div>
-                                <small>Inventory finance · 18 months</small>
+                                <div class="ln-applicant">Crestview Retail</div>
+                                <div class="ln-product">Inventory finance · 18 months</div>
                             </td>
-                            <td><strong>$95,000</strong></td>
+                            <td class="ln-amount">$95,000</td>
                             <td><span class="ln-status ln-status-review">Under review</span></td>
                             <td><span class="ln-risk ln-risk-high">High · 592</span></td>
                             <td>Ethan Clark</td>
                             <td>Oct 29, 2026</td>
-                            <td><a href="#">Assess risk</a></td>
+                            <td><a href="#" class="ln-action">Assess risk</a></td>
                         </tr>
                     </tbody>
                 </table>
             </div>
             <div class="ln-table-footer">
-                <p>Showing 1–5 of 32 applications · Amounts in USD</p>
-                <nav class="ln-pagination" aria-label="Loan applications pages">
-                    <button type="button" aria-label="Previous page"><i class="bi bi-chevron-left"></i></button>
-                    <button class="ln-page-active" type="button" aria-current="page">1</button>
-                    <button type="button">2</button>
-                    <button type="button">3</button>
-                    <button type="button" aria-label="Next page"><i class="bi bi-chevron-right"></i></button>
+                <div class="ln-footer-note" id="lnShowing">Showing 1–5 of 32 applications · Amounts in USD</div>
+                <nav class="ln-pagination" aria-label="Table pagination">
+                    <button class="ln-page-btn" type="button" aria-label="Previous page"><i
+                            class="bi bi-chevron-left"></i></button>
+                    <button class="ln-page-btn active" type="button">1</button><button class="ln-page-btn"
+                        type="button">2</button><button class="ln-page-btn" type="button">3</button>
+                    <button class="ln-page-btn" type="button" aria-label="Next page"><i
+                            class="bi bi-chevron-right"></i></button>
                 </nav>
             </div>
         </section>
     </main>
+
+    <!-- New application modal -->
+    <div class="modal fade" id="lnNewApplication" tabindex="-1" aria-labelledby="lnNewApplicationLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4">
+                <div class="modal-header">
+                    <h5 class="modal-title fs-6" id="lnNewApplicationLabel">New loan application</h5><button
+                        type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="lnApplicationForm">
+                        <div class="mb-3"><label class="form-label small">Applicant / Business name</label><input
+                                class="form-control form-control-sm" required placeholder="Enter applicant name"></div>
+                        <div class="mb-3"><label class="form-label small">Loan amount (USD)</label><input
+                                class="form-control form-control-sm" type="number" min="1" required
+                                placeholder="250000"></div>
+                        <div class="mb-3"><label class="form-label small">Loan product</label><select
+                                class="form-select form-select-sm">
+                                <option>Working capital</option>
+                                <option>Equipment finance</option>
+                                <option>Business expansion</option>
+                                <option>Inventory finance</option>
+                            </select></div>
+                        <button class="btn btn-sm w-100 text-white" style="background:#5746dd" type="submit">Create
+                            application</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Search and filter the visible sample applications.
+        const lnSearch = document.getElementById('lnSearch');
+        const lnStatus = document.getElementById('lnStatusFilter');
+        const lnRisk = document.getElementById('lnRiskFilter');
+        const lnRows = [...document.querySelectorAll('#lnTableBody tr')];
+
+        function lnFilterRows() {
+            const query = lnSearch.value.trim().toLowerCase();
+            let visible = 0;
+            lnRows.forEach(row => {
+                const matchesText = row.innerText.toLowerCase().includes(query);
+                const matchesStatus = lnStatus.value === 'All' || row.dataset.status === lnStatus.value;
+                const matchesRisk = lnRisk.value === 'All' || row.dataset.risk === lnRisk.value;
+                const show = matchesText && matchesStatus && matchesRisk;
+                row.style.display = show ? '' : 'none';
+                if (show) visible++;
+            });
+            document.getElementById('lnShowing').textContent =
+                `Showing ${visible ? 1 : 0}–${visible} of ${visible} matching applications · Amounts in USD`;
+        }
+        lnSearch.addEventListener('input', lnFilterRows);
+        lnStatus.addEventListener('change', lnFilterRows);
+        lnRisk.addEventListener('change', lnFilterRows);
+
+        // Export the sample table rows to CSV.
+        document.getElementById('lnExportBtn').addEventListener('click', () => {
+            const rows = [...document.querySelectorAll('.ln-table tr')];
+            const csv = rows.map(row => [...row.querySelectorAll('th,td')]
+                .map(cell => '"' + cell.innerText.trim().replace(/"/g, '""').replace(/\n/g, ' ') + '"').join(',')).join('\n');
+            const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url; link.download = 'loan-applications.csv'; link.click();
+            URL.revokeObjectURL(url);
+        });
+
+        document.getElementById('lnApplicationForm').addEventListener('submit', event => {
+            event.preventDefault();
+            alert('Application form submitted (demo). Connect this form to your backend to save records.');
+            bootstrap.Modal.getInstance(document.getElementById('lnNewApplication')).hide();
+            event.target.reset();
+        });
+    </script>
 </body>
+
 </html>
