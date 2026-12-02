@@ -3,338 +3,699 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="sl dashboard and revenue pipeline">
-    <title>sl Dashboard</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-        crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <title>Sales | BizOps Enterprise</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-        <aside class="sidebar">
-        <div class="brand">
-            <div class="brand-icon"><i class="bi bi-graph-up-arrow"></i></div>
-            <div>
+    <!-- sidebar  -->
+    <aside class="sl-sidebar" id="slSidebar">
+        <!-- logo -->
+        <div class="sl-logo">
+            <div class="sl-logo-icon">
+                <i class="bi bi-bar-chart-line-fill"></i>
+            </div>
+            <div class="sl-logo-text">
                 <h4>BizOps</h4>
                 <span>ENTERPRISE</span>
             </div>
         </div>
-        <div class="workspace">
-            <h6>Aster Financial <i class="bi bi-chevron-expand float-end"></i></h6>
-            <small>Enterprise workspace</small>
-        </div>
-
-        <p class="menu-title">WORKSPACE</p>
-
-        <nav class="side-menu">
-            <a href="#" class="active"><i class="bi bi-grid"></i> Dashboard</a>
-            <a href="finance.html"><i class="bi bi-wallet2"></i> Finance</a>
-            <a href="sales.html"><i class="bi bi-graph-up"></i> sl</a>
-            <a href="loans.html"><i class="bi bi-bank"></i> Loans</a>
-            <a href="hr.html"><i class="bi bi-people"></i> HR</a>
-            <a href="#"><i class="bi bi-layers"></i> Operations <span class="count">12</span></a>
-        </nav>
-
-        <div class="security-card">
-            <i class="bi bi-shield-check"></i>
-            <h6>Your business, protected.</h6>
-            <p>Encrypted data. Clear audit trails. Confidence at every step.</p>
-        </div>
-
-        <a href="#" class="help-link"><i class="bi bi-question-circle"></i> Help & resources</a>
-
-        <div class="sidebar-footer">
-            Smart Business. Smarter Operations.
-            <br>© 2026 BizOps Enterprise
-        </div>
-    </aside>
-        <main class="sl-page">
-            <header class="topbar">
-            <div class="breadcrumb-text">
-                Workspace <i class="bi bi-chevron-right"></i> <strong>Dashboard</strong>
-            </div>
-
-            <div class="search-box">
-                <i class="bi bi-search"></i>
-                <input type="text" placeholder="Search transactions, people, or anything...">
-                <span>⌘ K</span>
-            </div>
-
-            <div class="top-actions">
-                <i class="bi bi-bell notification"></i>
-                <div class="profile">
-                    <div class="profile-avatar">AC</div>
-                    <div>
-                        <h6>User</h6>
-                        <small>Administrator</small>
-                    </div>
-                    <i class="bi bi-chevron-down"></i>
-                </div>
-            </div>
-        </header>
-            <section class="sl-header">
+        <!-- workspace -->
+        <div class="sl-workspace">
+            <div class="sl-workspace-info">
                 <div>
-                    <h2>Sales</h2>
-                    <p>Turn stronger relationships into a predictable revenue pipeline.</p>
+                    <h6>Aster Financial</h6>
+                    <p>Enterprise workspace</p>
                 </div>
-                <div class="sl-header-actions">
-                    <button class="sl-date-btn">
-                        <i class="bi bi-calendar3"></i>
-                        Oct 1 – 31, 2026
-                    </button>
-                    <button class="sl-primary-btn">
-                        <i class="bi bi-plus-lg"></i>
-                        New opportunity
-                    </button>
-                </div>
-            </section>
-            <section class="sl-stats-grid">
-                <div class="sl-stat-card">
-                    <div class="sl-stat-top">
-                        <span>Closed revenue</span>
-                        <span class="sl-stat-icon sl-icon-green">
-                            <i class="bi bi-trophy"></i>
-                        </span>
-                    </div>
-                    <div class="sl-stat-value-row">
-                        <h3>$2,480,000</h3>
-                        <span class="sl-growth"><i class="bi bi-arrow-up-right"></i> 12.7%</span>
-                    </div>
-                    <p>October · 82.7% of $3M target</p>
-                </div>
-                <div class="sl-stat-card">
-                    <div class="sl-stat-top">
-                        <span>Open pipeline</span>
-                        <span class="sl-stat-icon sl-icon-purple">
-                            <i class="bi bi-graph-up-arrow"></i>
-                        </span>
-                    </div>
-                    <div class="sl-stat-value-row">
-                        <h3>$4,820,000</h3>
-                        <span class="sl-growth"><i class="bi bi-arrow-up-right"></i> 18.2%</span>
-                    </div>
-                    <p>42 opportunities · 4 active stages</p>
-                </div>
-                <div class="sl-stat-card">
-                    <div class="sl-stat-top">
-                        <span>Win rate</span>
-                        <span class="sl-stat-icon sl-icon-purple">
-                            <i class="bi bi-bullseye"></i>
-                        </span>
-                    </div>
-                    <div class="sl-stat-value-row">
-                        <h3>34.6%</h3>
-                        <span class="sl-growth"><i class="bi bi-arrow-up-right"></i> 3.2 pts</span>
-                    </div>
-                    <p>18 won / 52 closed opportunities</p>
-                </div>
-                <div class="sl-stat-card">
-                    <div class="sl-stat-top">
-                        <span>Average deal size</span>
-                        <span class="sl-stat-icon sl-icon-orange">
-                            <i class="bi bi-cash-stack"></i>
-                        </span>
-                    </div>
-                    <div class="sl-stat-value-row">
-                        <h3>$137,778</h3>
-                        <span class="sl-growth"><i class="bi bi-arrow-up-right"></i> 8.1%</span>
-                    </div>
-                    <p>Based on 18 wins this month</p>
-                </div>
-            </section>
-            <section class="sl-overview-grid">
-                <div class="sl-pipeline-card">
-                    <div class="sl-card-heading">
-                        <div>
-                            <h3>Pipeline by stage</h3>
-                            <p>42 open opportunities · $4.82M total value</p>
-                        </div>
-                        <a href="#" class="sl-view-link">
-                            View pipeline <i class="bi bi-arrow-right"></i>
-                        </a>
-                    </div>
-                    <div class="sl-pipeline-stages">
-                        <div class="sl-stage">
-                            <div class="sl-stage-heading">
-                                <span>New lead</span>
-                                <small>14 deals</small>
-                            </div>
-                            <h4>$1.12M</h4>
-                            <div class="sl-progress">
-                                <div class="sl-progress-fill sl-stage-one"></div>
-                            </div>
-                        </div>
-                        <div class="sl-stage">
-                            <div class="sl-stage-heading">
-                                <span>Qualified</span>
-                                <small>12 deals</small>
-                            </div>
-                            <h4>$1.36M</h4>
-                            <div class="sl-progress">
-                                <div class="sl-progress-fill sl-stage-two"></div>
-                            </div>
-                        </div>
-                        <div class="sl-stage">
-                            <div class="sl-stage-heading">
-                                <span>Proposal</span>
-                                <small>10 deals</small>
-                            </div>
-                            <h4>$1.48M</h4>
-                            <div class="sl-progress">
-                                <div class="sl-progress-fill sl-stage-three"></div>
-                            </div>
-                        </div>
-                        <div class="sl-stage">
-                            <div class="sl-stage-heading">
-                                <span>Negotiation</span>
-                                <small>6 deals</small>
-                            </div>
-                            <h4>$860k</h4>
-                            <div class="sl-progress">
-                                <div class="sl-progress-fill sl-stage-four"></div>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-                <div class="sl-target-card">
-                    <div class="sl-target-heading">
-                        <h3>October revenue target</h3>
-                        <span>On track</span>
-                    </div>
-                    <div class="sl-target-value">
-                        <h2>82.7%</h2>
-                        <p>$2.48M of $3.00M</p>
-                    </div>
-                    <div class="sl-target-progress">
-                        <div class="sl-target-fill"></div>
-                    </div>
-                    <p class="sl-target-remaining">
-                        $520,000 remaining to reach target
-                    </p>
-                </div>
-            </section>
-            <section class="sl-opportunities-card">
-                <div class="sl-opportunities-heading">
-                    <div class="sl-opportunities-title">
-                        <h3>Opportunities</h3>
-                        <span>42 open</span>
-                    </div>
-                    <a href="#" class="sl-view-link">
-                        Board view <i class="bi bi-arrow-left-right"></i>
+                <i class="bi bi-chevron-expand"></i>
+            </div>
+        </div>
+        <!-- navigation -->
+        <div class="sl-sidebar-menu">
+            <p class="sl-menu-heading">WORKSPACE</p>
+            <ul class="sl-nav-list">
+                <li>
+                    <a href="index.html" class="sl-nav-link">
+                        <i class="bi bi-grid"></i>
+                        <span>Dashboard</span>
                     </a>
+                </li>
+                <li>
+                    <a href="finance.html" class="sl-nav-link">
+                        <i class="bi bi-wallet2"></i>
+                        <span>Finance</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="sales.html" class="sl-nav-link sl-active">
+                        <i class="bi bi-graph-up-arrow"></i>
+                        <span>Sales</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="loans.html" class="sl-nav-link">
+                        <i class="bi bi-bank"></i>
+                        <span>Loans</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="hr.html" class="sl-nav-link">
+                        <i class="bi bi-people"></i>
+                        <span>HR</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="sl-nav-link">
+                        <i class="bi bi-layers"></i>
+                        <span>Operations</span>
+                        <span class="sl-menu-count">12</span>
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+        <!-- security card -->
+        <div class="sl-sidebar-bottom">
+            <div class="sl-security-card">
+                <i class="bi bi-shield-check"></i>
+                <h6>Your business, protected.</h6>
+                <p>
+                    Encrypted data. Clear audit trails.
+                    Confidence at every step.
+                </p>
+            </div>
+            <a href="#" class="sl-help-link">
+                <i class="bi bi-question-circle"></i>
+                <span>Help & resources</span>
+            </a>
+
+            <div class="sl-sidebar-footer">
+                <p>Smart Business. Smarter Operations.</p>
+                <span>© 2026 BizOps Enterprise</span>
+            </div>
+
+        </div>
+
+    </aside>
+    <div class="sl-main-wrapper">
+        <header class="sl-topbar">
+            <div class="sl-topbar-left">
+                <button class="sl-mobile-toggle" id="slMenuToggle" type="button">
+                    <i class="bi bi-list"></i>
+                </button>
+                <div class="sl-global-search">
+                    <i class="bi bi-search"></i>
+                    <input
+                        type="search"
+                        placeholder="Search transactions, people, or anything..."
+                        aria-label="Global search"
+                    >
+                    <span class="sl-search-shortcut">⌘ K</span>
                 </div>
-                <div class="sl-filters">
-                    <div class="sl-search">
-                        <i class="bi bi-search"></i>
-                        <input type="text" placeholder="Search opportunities...">
+
+            </div>
+
+            <div class="sl-topbar-right">
+
+                <button class="sl-notification-btn" type="button" aria-label="Notifications">
+                    <i class="bi bi-bell"></i>
+                    <span class="sl-notification-dot"></span>
+                </button>
+
+                <div class="sl-topbar-divider"></div>
+
+                <div class="sl-user-profile">
+
+                    <div class="sl-user-avatar">AC</div>
+
+                    <div class="sl-user-info">
+                        <h6>Alex Carter</h6>
+                        <p>Sales executive</p>
                     </div>
-                    <div class="sl-filter-buttons">
-                        <button class="sl-filter-active">All opportunities</button>
-                        <button>Owner: All <i class="bi bi-chevron-down"></i></button>
-                        <button>Stage: All <i class="bi bi-chevron-down"></i></button>
-                        <button>More filters <i class="bi bi-chevron-down"></i></button>
-                    </div>
-                    <button class="sl-settings-btn">
-                        <i class="bi bi-sliders"></i>
-                    </button>
+
+                    <i class="bi bi-chevron-down sl-user-arrow"></i>
 
                 </div>
-                <!-- Table -->
-                <div class="sl-table-wrapper">
-                    <table class="sl-table">
-                        <thead>
-                            <tr>
-                                <th>COMPANY / OPPORTUNITY</th>
-                                <th>DEAL VALUE</th>
-                                <th>STAGE</th>
-                                <th>PROBABILITY</th>
-                                <th>OWNER</th>
-                                <th>EXPECTED CLOSE</th>
-                                <th>NEXT STEP</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>
-                                    <div class="sl-company-name">Northstar Capital</div>
-                                    <small>OPP-0248 · Advisory services</small>
-                                </td>
-                                <td><strong>$480,000</strong></td>
-                                <td><span class="sl-stage-badge sl-badge-negotiation">Negotiation</span></td>
-                                <td>85%</td>
-                                <td>Olivia Chen</td>
-                                <td>Nov 06, 2026</td>
-                                <td><a href="#">Send contract</a></td>
-                            </tr>
-                            <tr>
-                                <td>
-                                    <div class="sl-company-name">Meridian Group</div>
-                                    <small>OPP-0247 · Lending partnership</small>
-                                </td>
-                                <td><strong>$325,000</strong></td>
-                                <td><span class="sl-stage-badge sl-badge-proposal">Proposal</span></td>
-                                <td>65%</td>
-                                <td>James Wilson</td>
-                                <td>Nov 10, 2026</td>
-                                <td><a href="#">Follow up</a></td>
-                            </tr>
-                            <tr>
-                                <td>
-                                    <div class="sl-company-name">Atlas Ventures</div>
-                                    <small>OPP-0246 · Treasury management</small>
-                                </td>
-                                <td><strong>$280,000</strong></td>
-                                <td><span class="sl-stage-badge sl-badge-qualified">Qualified</span></td>
-                                <td>40%</td>
-                                <td>James Wilson</td>
-                                <td>Nov 12, 2026</td>
-                                <td><a href="#">Book discovery</a></td>
-                            </tr>
-                            <tr>
-                                <td>
-                                    <div class="sl-company-name">Evergreen Partners</div>
-                                    <small>OPP-0245 · Business financing</small>
-                                </td>
-                                <td><strong>$210,000</strong></td>
-                                <td><span class="sl-stage-badge sl-badge-proposal">Proposal</span></td>
-                                <td>60%</td>
-                                <td>Olivia Chen</td>
-                                <td>Nov 14, 2026</td>
-                                <td><a href="#">Review proposal</a></td>
-                            </tr>
-                            <tr>
-                                <td>
-                                    <div class="sl-company-name">Summit Holdings</div>
-                                    <small>OPP-0244 · Advisory services</small>
-                                </td>
-                                <td><strong>$195,000</strong></td>
-                                <td><span class="sl-stage-badge sl-badge-new">New lead</span></td>
-                                <td>20%</td>
-                                <td>Olivia Chen</td>
-                                <td>Nov 18, 2026</td>
-                                <td><a href="#">Qualify lead</a></td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <div class="sl-table-footer">
-                    <p>Showing 1–5 of 42 opportunities · Values in USD</p>
-                    <div class="sl-pagination">
-                        <button><i class="bi bi-chevron-left"></i></button>
-                        <button class="sl-page-active">1</button>
-                        <button>2</button>
-                        <button>3</button>
-                        <button><i class="bi bi-chevron-right"></i></button>
+
+            </div>
+
+        </header>
+        <main class="sl-sales-page">
+            <div class="container-fluid sl-sales-container">
+                <!-- Page Heading -->
+                <section class="sl-page-heading d-flex flex-wrap justify-content-between align-items-center gap-3">
+                    <div>
+                        <h1 class="sl-page-title">Sales</h1>
+                        <p class="sl-page-subtitle mb-0">
+                            Turn stronger relationships into a predictable revenue pipeline.
+                        </p>
                     </div>
-                </div>
-            </section>
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="btn sl-date-btn" type="button">
+                            <i class="bi bi-calendar3"></i>
+                            <span>Oct 1 – 31, 2026</span>
+                        </button>
+                        <button class="btn sl-primary-btn" type="button">
+                            <i class="bi bi-plus-lg"></i>
+                            <span>New opportunity</span>
+                        </button>
+                    </div>
+                </section>
+                <section class="row g-3 sl-kpi-row">
+                    <!-- Closed Revenue -->
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <article class="sl-kpi-card h-100">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="sl-kpi-label">Closed revenue</span>
+
+                                <span class="sl-kpi-icon sl-icon-green">
+                                    <i class="bi bi-trophy"></i>
+                                </span>
+                            </div>
+                            <div class="d-flex align-items-end justify-content-between gap-2 mt-2">
+                                <h2 class="sl-kpi-value">$2,480,000</h2>
+
+                                <span class="sl-kpi-growth">
+                                    <i class="bi bi-arrow-up-right"></i> 12.7%
+                                </span>
+                            </div>
+
+                            <p class="sl-kpi-note mb-0">
+                                October · 82.7% of $3M target
+                            </p>
+
+                        </article>
+                    </div>
+
+
+                    <!-- Open Pipeline -->
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <article class="sl-kpi-card h-100">
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="sl-kpi-label">Open pipeline</span>
+
+                                <span class="sl-kpi-icon sl-icon-purple">
+                                    <i class="bi bi-bar-chart-line-fill"></i>
+                                </span>
+                            </div>
+
+                            <div class="d-flex align-items-end justify-content-between gap-2 mt-2">
+                                <h2 class="sl-kpi-value">$4,820,000</h2>
+
+                                <span class="sl-kpi-growth">
+                                    <i class="bi bi-arrow-up-right"></i> 18.2%
+                                </span>
+                            </div>
+
+                            <p class="sl-kpi-note mb-0">
+                                42 opportunities · 4 active stages
+                            </p>
+
+                        </article>
+                    </div>
+
+
+                    <!-- Win Rate -->
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <article class="sl-kpi-card h-100">
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="sl-kpi-label">Win rate</span>
+
+                                <span class="sl-kpi-icon sl-icon-purple">
+                                    <i class="bi bi-bullseye"></i>
+                                </span>
+                            </div>
+
+                            <div class="d-flex align-items-end justify-content-between gap-2 mt-2">
+                                <h2 class="sl-kpi-value">34.6%</h2>
+
+                                <span class="sl-kpi-growth">
+                                    <i class="bi bi-arrow-up-right"></i> 3.2 pts
+                                </span>
+                            </div>
+
+                            <p class="sl-kpi-note mb-0">
+                                18 won / 52 closed opportunities
+                            </p>
+
+                        </article>
+                    </div>
+
+
+                    <!-- Average Deal Size -->
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <article class="sl-kpi-card h-100">
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="sl-kpi-label">Average deal size</span>
+
+                                <span class="sl-kpi-icon sl-icon-gold">
+                                    <i class="bi bi-cash-coin"></i>
+                                </span>
+                            </div>
+
+                            <div class="d-flex align-items-end justify-content-between gap-2 mt-2">
+                                <h2 class="sl-kpi-value">$137,778</h2>
+
+                                <span class="sl-kpi-growth">
+                                    <i class="bi bi-arrow-up-right"></i> 8.1%
+                                </span>
+                            </div>
+
+                            <p class="sl-kpi-note mb-0">
+                                Based on 18 wins this month
+                            </p>
+
+                        </article>
+                    </div>
+
+                </section>
+
+
+                <!-- ================= PIPELINE SECTION ================= -->
+                <section class="row g-3 sl-pipeline-row">
+
+                    <!-- Pipeline by Stage -->
+                    <div class="col-12 col-xl-8">
+
+                        <article class="sl-panel sl-pipeline-panel h-100">
+
+                            <div class="d-flex justify-content-between align-items-start gap-3">
+
+                                <div>
+                                    <h2 class="sl-section-title">Pipeline by stage</h2>
+                                    <p class="sl-section-subtitle mb-0">
+                                        42 open opportunities · $4.82M total value
+                                    </p>
+                                </div>
+
+                                <a href="#" class="sl-text-link">
+                                    View pipeline <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+
+                            <div class="row g-3 sl-stage-grid">
+
+                                <!-- New Lead -->
+                                <div class="col-6 col-md-3">
+
+                                    <div class="sl-stage-head">
+                                        <span>New lead</span>
+                                        <small>14 deals</small>
+                                    </div>
+
+                                    <div class="sl-stage-value">$1.12M</div>
+
+                                    <div class="progress sl-stage-progress">
+                                        <div class="progress-bar sl-stage-bar sl-stage-one"
+                                             style="width:72%">
+                                        </div>
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Qualified -->
+                                <div class="col-6 col-md-3">
+
+                                    <div class="sl-stage-head">
+                                        <span>Qualified</span>
+                                        <small>12 deals</small>
+                                    </div>
+
+                                    <div class="sl-stage-value">$1.36M</div>
+
+                                    <div class="progress sl-stage-progress">
+                                        <div class="progress-bar sl-stage-bar sl-stage-two"
+                                             style="width:91%">
+                                        </div>
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Proposal -->
+                                <div class="col-6 col-md-3">
+
+                                    <div class="sl-stage-head">
+                                        <span>Proposal</span>
+                                        <small>10 deals</small>
+                                    </div>
+
+                                    <div class="sl-stage-value">$1.48M</div>
+
+                                    <div class="progress sl-stage-progress">
+                                        <div class="progress-bar sl-stage-bar sl-stage-three"
+                                             style="width:100%">
+                                        </div>
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Negotiation -->
+                                <div class="col-6 col-md-3">
+
+                                    <div class="sl-stage-head">
+                                        <span>Negotiation</span>
+                                        <small>6 deals</small>
+                                    </div>
+
+                                    <div class="sl-stage-value">$860k</div>
+
+                                    <div class="progress sl-stage-progress">
+                                        <div class="progress-bar sl-stage-bar sl-stage-four"
+                                             style="width:62%">
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- Revenue Target -->
+                    <div class="col-12 col-xl-4">
+
+                        <article class="sl-target-card h-100">
+
+                            <div class="d-flex justify-content-between align-items-center gap-2">
+
+                                <h2 class="sl-target-title mb-0">
+                                    October revenue target
+                                </h2>
+
+                                <span class="sl-target-status">On track</span>
+
+                            </div>
+
+                            <div class="d-flex align-items-baseline gap-2 sl-target-numbers">
+
+                                <span class="sl-target-percent">82.7%</span>
+
+                                <span class="sl-target-amount">
+                                    $2.48M of $3.00M
+                                </span>
+
+                            </div>
+
+                            <div class="progress sl-target-progress">
+
+                                <div class="progress-bar"
+                                     role="progressbar"
+                                     style="width:82.7%"
+                                     aria-valuenow="82.7"
+                                     aria-valuemin="0"
+                                     aria-valuemax="100">
+                                </div>
+
+                            </div>
+
+                            <p class="sl-target-remaining mb-0">
+                                $520,000 remaining to reach target
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ================= OPPORTUNITIES ================= -->
+                <section class="sl-panel sl-opportunities-panel">
+
+                    <!-- Table Heading -->
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 sl-opportunities-heading">
+
+                        <div class="d-flex align-items-center gap-3">
+
+                            <h2 class="sl-section-title mb-0">Opportunities</h2>
+
+                            <span class="sl-open-count">42 open</span>
+
+                        </div>
+
+                        <a href="#" class="sl-text-link">
+                            Board view <i class="bi bi-arrow-left-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <!-- Search and Filters -->
+                    <div class="sl-table-toolbar d-flex flex-wrap align-items-center gap-2">
+
+                        <div class="sl-search-box">
+                            <i class="bi bi-search"></i>
+
+                            <input
+                                type="search"
+                                class="form-control"
+                                id="slOpportunitySearch"
+                                placeholder="Search opportunities..."
+                                aria-label="Search opportunities"
+                            >
+                        </div>
+
+                        <button class="btn sl-filter-btn sl-filter-active" type="button">
+                            All opportunities
+                        </button>
+
+                        <button class="btn sl-filter-btn" type="button">
+                            Owner: All <i class="bi bi-chevron-down"></i>
+                        </button>
+
+                        <button class="btn sl-filter-btn" type="button">
+                            Stage: All <i class="bi bi-chevron-down"></i>
+                        </button>
+
+                        <button class="btn sl-filter-btn" type="button">
+                            More filters <i class="bi bi-chevron-down"></i>
+                        </button>
+
+                        <button class="btn sl-column-btn ms-auto" type="button" aria-label="Table settings">
+                            <i class="bi bi-sliders"></i>
+                        </button>
+
+                    </div>
+
+
+                    <!-- Opportunities Table -->
+                    <div class="table-responsive sl-table-wrap">
+
+                        <table class="table sl-opportunities-table align-middle mb-0" id="slOpportunityTable">
+
+                            <thead>
+                                <tr>
+                                    <th scope="col">Company / Opportunity</th>
+                                    <th scope="col">Deal value</th>
+                                    <th scope="col">Stage</th>
+                                    <th scope="col">Probability</th>
+                                    <th scope="col">Owner</th>
+                                    <th scope="col">Expected close</th>
+                                    <th scope="col">Next step</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>
+                                        <strong>Northstar Capital</strong>
+                                        <small>OPP-0248 · Advisory services</small>
+                                    </td>
+
+                                    <td class="sl-deal-value">$480,000</td>
+
+                                    <td>
+                                        <span class="sl-stage-badge sl-badge-negotiation">
+                                            Negotiation
+                                        </span>
+                                    </td>
+
+                                    <td>85%</td>
+                                    <td>Olivia Chen</td>
+                                    <td>Nov 06, 2026</td>
+                                    <td><a href="#" class="sl-next-step">Send contract</a></td>
+                                </tr>
+
+
+                                <tr>
+                                    <td>
+                                        <strong>Meridian Group</strong>
+                                        <small>OPP-0247 · Lending partnership</small>
+                                    </td>
+
+                                    <td class="sl-deal-value">$325,000</td>
+
+                                    <td>
+                                        <span class="sl-stage-badge sl-badge-proposal">
+                                            Proposal
+                                        </span>
+                                    </td>
+
+                                    <td>65%</td>
+                                    <td>James Wilson</td>
+                                    <td>Nov 10, 2026</td>
+                                    <td><a href="#" class="sl-next-step">Follow up</a></td>
+                                </tr>
+
+
+                                <tr>
+                                    <td>
+                                        <strong>Atlas Ventures</strong>
+                                        <small>OPP-0246 · Treasury management</small>
+                                    </td>
+
+                                    <td class="sl-deal-value">$280,000</td>
+
+                                    <td>
+                                        <span class="sl-stage-badge sl-badge-qualified">
+                                            Qualified
+                                        </span>
+                                    </td>
+
+                                    <td>40%</td>
+                                    <td>James Wilson</td>
+                                    <td>Nov 12, 2026</td>
+                                    <td><a href="#" class="sl-next-step">Book discovery</a></td>
+                                </tr>
+
+
+                                <tr>
+                                    <td>
+                                        <strong>Evergreen Partners</strong>
+                                        <small>OPP-0245 · Business financing</small>
+                                    </td>
+
+                                    <td class="sl-deal-value">$210,000</td>
+
+                                    <td>
+                                        <span class="sl-stage-badge sl-badge-proposal">
+                                            Proposal
+                                        </span>
+                                    </td>
+
+                                    <td>60%</td>
+                                    <td>Olivia Chen</td>
+                                    <td>Nov 14, 2026</td>
+                                    <td><a href="#" class="sl-next-step">Review proposal</a></td>
+                                </tr>
+
+
+                                <tr>
+                                    <td>
+                                        <strong>Summit Holdings</strong>
+                                        <small>OPP-0244 · Advisory services</small>
+                                    </td>
+
+                                    <td class="sl-deal-value">$195,000</td>
+
+                                    <td>
+                                        <span class="sl-stage-badge sl-badge-new">
+                                            New lead
+                                        </span>
+                                    </td>
+
+                                    <td>20%</td>
+                                    <td>Olivia Chen</td>
+                                    <td>Nov 18, 2026</td>
+                                    <td><a href="#" class="sl-next-step">Qualify lead</a></td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <!-- Table Footer -->
+                    <div class="sl-table-footer d-flex flex-wrap justify-content-between align-items-center gap-2">
+
+                        <span>
+                            Showing 1–5 of 42 opportunities · Values in USD
+                        </span>
+
+                        <nav aria-label="Opportunity pages">
+
+                            <ul class="pagination sl-pagination mb-0">
+
+                                <li class="page-item">
+                                    <a class="page-link" href="#" aria-label="Previous">
+                                        <i class="bi bi-chevron-left"></i>
+                                    </a>
+                                </li>
+
+                                <li class="page-item active">
+                                    <a class="page-link" href="#">1</a>
+                                </li>
+
+                                <li class="page-item">
+                                    <a class="page-link" href="#">2</a>
+                                </li>
+
+                                <li class="page-item">
+                                    <a class="page-link" href="#">3</a>
+                                </li>
+
+                                <li class="page-item">
+                                    <a class="page-link" href="#" aria-label="Next">
+                                        <i class="bi bi-chevron-right"></i>
+                                    </a>
+                                </li>
+
+                            </ul>
+
+                        </nav>
+
+                    </div>
+
+                </section>
+
+            </div>
+
         </main>
+
+    </div>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script>
+        // Mobile sidebar toggle
+        const slMenuToggle = document.getElementById("slMenuToggle");
+        const slSidebar = document.getElementById("slSidebar");
+
+        slMenuToggle.addEventListener("click", function () {
+            slSidebar.classList.toggle("sl-sidebar-open");
+        });
+
+        // Opportunity table search
+        const slSearchInput = document.getElementById("slOpportunitySearch");
+        const slTableRows = document.querySelectorAll("#slOpportunityTable tbody tr");
+
+        slSearchInput.addEventListener("input", function () {
+            const slSearchValue = this.value.toLowerCase();
+
+            slTableRows.forEach(function (row) {
+                const slRowText = row.textContent.toLowerCase();
+                row.style.display = slRowText.includes(slSearchValue) ? "" : "none";
+            });
+        });
+    </script>
+
 </body>
 </html>
