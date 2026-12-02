@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | BizOps Enterprise</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside class="odp-sidebar" id="odpSidebar">
+        <div class="odp-logo">
+            <div class="odp-logo-icon">
+                <i class="bi bi-bar-chart-line-fill"></i>
+            </div>
+            <div class="odp-logo-text">
+                <h4>BizOps</h4>
+                <span>ENTERPRISE</span>
+            </div>
+        </div>
+        <!-- Workspace -->
+        <div class="odp-workspace">
+            <div class="odp-workspace-info">
+                <div>
+                    <h6>Aster Financial</h6>
+                    <p>Enterprise workspace</p>
+                </div>
+                <i class="bi bi-chevron-expand"></i>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="odp-sidebar-menu">
+
+            <p class="odp-menu-heading">WORKSPACE</p>
+
+            <ul class="odp-nav-list">
+
+                <li>
+                    <a href="dashboard.html" class="odp-nav-link odp-active">
+                        <i class="bi bi-grid"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="odp-nav-link">
+                        <i class="bi bi-wallet2"></i>
+                        <span>Finance</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="sales.html" class="odp-nav-link">
+                        <i class="bi bi-graph-up-arrow"></i>
+                        <span>Sales</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="loan.html" class="odp-nav-link">
+                        <i class="bi bi-bank"></i>
+                        <span>Loans</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="odp-nav-link">
+                        <i class="bi bi-people"></i>
+                        <span>HR</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="odp-nav-link">
+                        <i class="bi bi-layers"></i>
+                        <span>Operations</span>
+                        <span class="odp-menu-count">12</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- Sidebar Bottom -->
+        <div class="odp-sidebar-bottom">
+
+            <div class="odp-security-card">
+                <i class="bi bi-shield-check"></i>
+                <h6>Your business, protected.</h6>
+                <p>
+                    Encrypted data. Clear audit trails.
+                    Confidence at every step.
+                </p>
+            </div>
+
+            <a href="#" class="odp-help-link">
+                <i class="bi bi-question-circle"></i>
+                <span>Help & resources</span>
+            </a>
+
+            <div class="odp-sidebar-footer">
+                <p>Smart Business. Smarter Operations.</p>
+                <span>© 2026 BizOps Enterprise</span>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN WRAPPER -->
+    <div class="odp-main-wrapper">
+
+        <!-- TOPBAR -->
+        <header class="odp-topbar">
+
+            <div class="odp-topbar-left">
+
+                <button class="odp-mobile-toggle" id="odpMenuToggle">
+                    <i class="bi bi-list"></i>
+                </button>
+
+                <!-- Breadcrumb -->
+                <div class="odp-breadcrumb">
+                    <a href="#">Workspace</a>
+                    <i class="bi bi-chevron-right"></i>
+                    <span>Dashboard</span>
+                </div>
+
+                <!-- Search -->
+                <div class="odp-global-search">
+                    <i class="bi bi-search"></i>
+                    <input
+                        type="search"
+                        placeholder="Search transactions, people, or anything..."
+                    >
+                    <span class="odp-search-shortcut">⌘ K</span>
+                </div>
+
+            </div>
+
+            <!-- Topbar Right -->
+            <div class="odp-topbar-right">
+
+                <button class="odp-notification-btn">
+                    <i class="bi bi-bell"></i>
+                    <span class="odp-notification-dot"></span>
+                </button>
+
+                <div class="odp-topbar-divider"></div>
+
+                <div class="odp-user-profile">
+
+                    <div class="odp-user-avatar">AC</div>
+
+                    <div class="odp-user-info">
+                        <h6>Alex Carter</h6>
+                        <p>Administrator</p>
+                    </div>
+
+                    <i class="bi bi-chevron-down odp-user-arrow"></i>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="odp-dashboard-page">
+
+            <div class="container-fluid odp-dashboard-container">
+
+                <!-- Page Heading -->
+                <section class="odp-page-heading">
+
+                    <div>
+                        <h1 class="odp-page-title">Dashboard</h1>
+                        <p class="odp-page-subtitle">
+                            Welcome to your BizOps Enterprise workspace.
+                        </p>
+                    </div>
+
+                </section>
+
+
+                <!-- Development Section -->
+                <section class="odp-development-wrapper">
+
+                    <div class="odp-development-content">
+
+                        <!-- Illustration -->
+                        <div class="odp-development-illustration">
+
+                            <div class="odp-illustration-circle odp-circle-one"></div>
+                            <div class="odp-illustration-circle odp-circle-two"></div>
+
+                            <div class="odp-illustration-icon">
+                                <i class="bi bi-code-slash"></i>
+                            </div>
+
+                            <div class="odp-floating-icon odp-floating-one">
+                                <i class="bi bi-gear-fill"></i>
+                            </div>
+
+                            <div class="odp-floating-icon odp-floating-two">
+                                <i class="bi bi-laptop"></i>
+                            </div>
+
+                            <div class="odp-floating-icon odp-floating-three">
+                                <i class="bi bi-lightning-charge-fill"></i>
+                            </div>
+
+                        </div>
+
+
+                        <!-- Development Badge -->
+                        <div class="odp-development-badge">
+                            <span class="odp-status-dot"></span>
+                            UNDER DEVELOPMENT
+                        </div>
+
+
+                        <!-- Heading -->
+                        <h2 class="odp-development-title">
+                            Something Great Is<br>
+                            <span>Coming Soon!</span>
+                        </h2>
+
+
+                        <!-- Description -->
+                        <p class="odp-development-description">
+                            We're working hard to bring you an enhanced
+                            dashboard experience. Our team is building
+                            powerful tools to help you manage your
+                            business more efficiently.
+                        </p>
+
+
+                        <!-- Progress -->
+                        <div class="odp-progress-section">
+
+                            <div class="odp-progress-heading">
+                                <span>Dashboard development</span>
+                                <span class="odp-progress-status">In progress</span>
+                            </div>
+
+                            <div class="odp-progress-track">
+                                <div class="odp-progress-bar"></div>
+                            </div>
+
+                            <p>
+                                We're working on something amazing.
+                                Stay tuned for updates!
+                            </p>
+
+                        </div>
+
+
+                        <!-- Features -->
+                        <div class="odp-upcoming-features">
+
+                            <div class="odp-feature-item">
+                                <div class="odp-feature-icon">
+                                    <i class="bi bi-graph-up-arrow"></i>
+                                </div>
+                                <span>Business Analytics</span>
+                            </div>
+
+                            <div class="odp-feature-item">
+                                <div class="odp-feature-icon">
+                                    <i class="bi bi-pie-chart"></i>
+                                </div>
+                                <span>Smart Reports</span>
+                            </div>
+
+                            <div class="odp-feature-item">
+                                <div class="odp-feature-icon">
+                                    <i class="bi bi-speedometer2"></i>
+                                </div>
+                                <span>Live Overview</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Bottom Information -->
+                <div class="odp-bottom-info">
+                    <span>
+                        <i class="bi bi-shield-check"></i>
+                        Your data remains safe and secure.
+                    </span>
+
+                    <span>
+                        BizOps Enterprise · 2026
+                    </span>
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script>
+
+        // Mobile Sidebar Toggle
+        const odpMenuToggle = document.getElementById("odpMenuToggle");
+        const odpSidebar = document.getElementById("odpSidebar");
+
+        odpMenuToggle.addEventListener("click", function () {
+            odpSidebar.classList.toggle("odp-sidebar-open");
+        });
+
+    </script>
+
+</body>
+</html>
